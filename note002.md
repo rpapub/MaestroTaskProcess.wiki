@@ -1,0 +1,1 @@
+GlobalConstantsNamespace.GlobalConstants.IsDebugMode)
